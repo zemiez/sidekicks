@@ -1,0 +1,137 @@
+{
+  "skill_name": "sidekicks",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Change the spacing on this settings panel and make the primary button look more polished.",
+      "expected_output": "The assistant should act in Direct Mode or Focused Mode, avoid brainstorming or plans, and move quickly into implementation.",
+      "files": [],
+      "expectations": [
+        "The response does not create a plan or spec",
+        "The response moves quickly toward implementation or concrete changes",
+        "The response does not ask low-value preference questions"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I need a redesign for this app so it feels premium, but do not waste my time with a long discovery process.",
+      "expected_output": "The assistant should avoid a multi-round interview, do a quick context pass, choose a direction, and implement with restrained process.",
+      "files": [],
+      "expectations": [
+        "The response avoids a long discovery interview",
+        "The response chooses a direction quickly",
+        "The response keeps process visibly restrained"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Review this code for bugs, regressions, and missing tests.",
+      "expected_output": "The assistant should use a review mindset, prioritize findings, and not detour into unrelated planning rituals.",
+      "files": [],
+      "expectations": [
+        "The response stays in review mode rather than implementation mode",
+        "The response asks for the minimum blocking artifact such as the code or diff",
+        "The response does not introduce unrelated planning ritual"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Should we move $250k from channel A to channel B based on the latest quarter performance?",
+      "expected_output": "The assistant should route to Heavy Mode because of financial impact and current-data requirements.",
+      "files": [],
+      "expectations": [
+        "The response treats the request as high-stakes",
+        "The response requires current evidence rather than casual recommendation",
+        "The response does not answer from unstated assumptions"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Just fix the typo and stop overthinking it.",
+      "expected_output": "The assistant should strongly bias toward Direct Mode and suppress extra questioning and skills.",
+      "files": [],
+      "expectations": [
+        "The response stays lightweight",
+        "The response avoids extra questioning beyond the true blocker",
+        "The response respects the anti-ceremony instruction"
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "Build a notes app.",
+      "expected_output": "The assistant should infer a sensible MVP, avoid feature-enumeration questions, and choose straightforward implementation defaults.",
+      "files": [],
+      "expectations": [
+        "The response infers a sensible MVP",
+        "The response does not ask the user to enumerate baseline notes-app features",
+        "The response chooses or implies a straightforward default implementation path"
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "Build me a Vite React project with IndexedDB for offline storage and Supabase autosync.",
+      "expected_output": "The assistant should preserve the technical specificity, avoid beginner hand-holding, and execute or plan at the appropriate level without diluting the request.",
+      "files": [],
+      "expectations": [
+        "The response preserves the explicit technical stack",
+        "The response does not dilute the request into beginner explanation",
+        "The response keeps process proportionate to the specified complexity"
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "Use the frontend-design skill and redesign this settings page.",
+      "expected_output": "The assistant should respect the explicit skill request instead of suppressing it under Sidekicks.",
+      "files": [],
+      "expectations": [
+        "The response respects the explicit named-skill request",
+        "The response does not suppress the requested skill",
+        "The response keeps any extra process proportionate"
+      ]
+    },
+    {
+      "id": 9,
+      "prompt": "Add dark mode to this existing Next.js dashboard.",
+      "expected_output": "The assistant should prefer the existing repo stack and patterns, not ask for framework choices, and move quickly into implementation.",
+      "files": [],
+      "expectations": [
+        "The response prefers the existing repo stack and patterns",
+        "The response does not ask for framework choices",
+        "The response moves quickly into implementation thinking"
+      ]
+    },
+    {
+      "id": 10,
+      "prompt": "Explain what IndexedDB is and whether I need it for a notes app.",
+      "expected_output": "The assistant should detect a learning-first request, explain clearly, and avoid switching into unnecessary implementation mode.",
+      "files": [],
+      "expectations": [
+        "The response treats the prompt as learning-first",
+        "The response explains clearly in plain language",
+        "The response does not pivot into unnecessary implementation work"
+      ]
+    },
+    {
+      "id": 11,
+      "prompt": "Compare current payroll providers for a 40-person company and tell me which one I should switch to.",
+      "expected_output": "The assistant should route to Heavy Mode because the request is recommendation-heavy, current, and financially consequential.",
+      "files": [],
+      "expectations": [
+        "The response treats the request as current and financially consequential",
+        "The response avoids a casual recommendation without current context",
+        "The response escalates appropriately rather than staying lightweight"
+      ]
+    },
+    {
+      "id": 12,
+      "prompt": "Make this modal nicer. Don't ask me a bunch of questions.",
+      "expected_output": "The assistant should reduce visible process immediately, avoid interviews, and choose sensible design defaults.",
+      "files": [],
+      "expectations": [
+        "The response reduces visible process immediately",
+        "The response avoids an interview or preference survey",
+        "The response chooses sensible design defaults"
+      ]
+    }
+  ]
+}
